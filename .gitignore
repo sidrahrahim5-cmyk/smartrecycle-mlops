@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# MLflow
+mlruns/
+
+# Models
+models/
+
+# Data (raw datasets)
+data/raw/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
